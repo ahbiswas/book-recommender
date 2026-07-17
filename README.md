@@ -1,6 +1,6 @@
 # Semantic Book Recommender
 
-App Link : https://ahbiswasbookrecommender.streamlit.app/
+App Link : https://ahbiswasbookrecommendersystem.streamlit.app/
 
 ## Description
 A book recommendation app that lets a user describe the kind of book they want in plain
