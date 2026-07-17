@@ -15,7 +15,7 @@ import streamlit as st
 load_dotenv()
 
 # Configure the Streamlit page (title shown in the browser tab, wide layout).
-st.set_page_config(page_title="Semantic book recommender", layout="wide")
+st.set_page_config(page_title="Book recommender", layout="wide")
 
 
 # Load the enriched books dataset and build/cache the Chroma vector store.
