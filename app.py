@@ -101,7 +101,7 @@ def build_caption(row) -> tuple[str, str]:
     return row["large_thumbnail"], caption
 
 
-st.title("Semantic book recommender")
+st.title("Book recommender")
 
 # Query form: free-text book description plus category and emotional-tone
 # filters, laid out in three columns with a submit button.
