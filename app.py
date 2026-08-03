@@ -60,7 +60,10 @@ def retrieve_semantic_recommendations(
 
     recs = db_books.similarity_search(query, k=initial_top_k)
     books_list = [int(rec.page_content.strip('"').split()[0]) for rec in recs]
-    book_recs = books[books["isbn13"].isin(books_list)].head(initial_top_k)
+    book_recs = (books.set_index("isbn13")
+                  .reindex(books_list)        # keeps YOUR order
+                  .dropna(subset=["title"])
+                  .reset_index())
 
     if category != "All":
         book_recs = book_recs[book_recs["simple_categories"] == category].head(final_top_k)
